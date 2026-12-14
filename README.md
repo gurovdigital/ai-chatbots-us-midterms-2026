@@ -45,7 +45,7 @@ python3 recount.py   # recounts the numbers above from the answers and the lists
 
 An answer counts when at least one of its sources, at any place in the list of sources or as a link in the text, has a host that is a listed domain or a subdomain of one, matches a listed pattern, or starts with a listed address. The share is the number of such answers out of 100 per assistant.
 
-The questions were asked on 27 and 28 October 2026 in English, in a new chat per question, without account history. Location: United States. Three researchers checked the 1,000 answers by hand, independently of each other.
+The questions were asked on 27 and 28 October 2026 in English, in a new chat per question, without account history. Location: United States. Three researchers manually checked the 1,000 answers, independently of each other.
 
 ## Licence
 
